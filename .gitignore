@@ -1,0 +1,123 @@
+## =====================
+## .NET / ASP.NET Core
+## =====================
+
+# Build output
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet
+*.nupkg
+*.snupkg
+.nuget/
+packages/
+!**/packages/repositories.config
+*.nuspec
+
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.opendb
+*.VC.db
+*.VC.VC.opendb
+
+# Rider
+.idea/
+*.sln.iml
+
+# MSBuild
+msbuild.log
+msbuild.err
+msbuild.wrn
+
+# Publish output
+[Pp]ublish/
+[Pp]ublish[Oo]utput/
+PublishScripts/
+
+# Test results
+[Tt]est[Rr]esult*/
+[Bb]uild[Ll]og.*
+*.trx
+*.coverage
+*.coveragexml
+_ReSharper*/
+*.[Rr]e[Ss]harper
+*.DotSettings.user
+
+# ASP.NET Core specifics
+appsettings.Development.json
+appsettings.Local.json
+appsettings.*.local.json
+
+# Entity Framework Core migrations (optional - remove if you want to track migrations)
+# **/Migrations/
+
+## =====================
+## Secrets & Config
+## =====================
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+.env
+.env.*
+!.env.example
+
+## =====================
+## Node.js / npm (if frontend exists)
+## =====================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+.npm
+.yarn/cache
+.yarn/unplugged
+dist/
+build/
+
+## =====================
+## OS & Editor
+## =====================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# VS Code
+.vscode/
+!.vscode/extensions.json
+!.vscode/settings.json
+
+## =====================
+## Miscellaneous
+## =====================
+*.bak
+*.tmp
+*.temp
+*.swp
+*.orig
